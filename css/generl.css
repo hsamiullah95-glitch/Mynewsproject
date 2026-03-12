@@ -1,0 +1,46 @@
+:root{
+    --danger:#eb2f06;
+
+    --warning:#fed330;
+    --dark: #2f3542;
+    --light-gray: #f1f2f6;
+    --light-orange:#ffC312;
+
+}
+
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+    animation:all 0.5s ease;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:rgb(252, 249, 249);
+}
+.container-fluid{
+    width: 100%;
+
+}
+
+.container{
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    /* border:1px solid black; */
+
+}
+
+.ml-5{margin-left: 5px;}
+.mr-5{margin-right: 5px;}
+.mt-5{margin-top: 5px;}
+.mb-5{margin-bottom: 5px;}
+
+
+.ml-10{margin-left: 10px;}
+.mr-10{margin-right: 10px;}
+.mt-10{margin-top: 10px;}
+.mb-10{margin-bottom: 10px;}
+
+.bg-white{background-color:white;}
